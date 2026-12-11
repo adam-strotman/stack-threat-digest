@@ -1,0 +1,36 @@
+{
+  "organization": "ThreatDigest",
+  "default_pills": [
+    "Windows",
+    "Linux",
+    "macOS",
+    "Chrome",
+    "Microsoft",
+    "Apple",
+    "Fortinet",
+    "Palo Alto",
+    "Cisco",
+    "Okta",
+    "VMware",
+    "Ivanti",
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "Apache",
+    "Nginx"
+  ],
+  "rss_feeds": [
+    {
+      "name": "CISA Advisories",
+      "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml"
+    },
+    {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/"
+    },
+    {
+      "name": "The Hacker News",
+      "url": "https://feeds.feedburner.com/TheHackersNews"
+    }
+  ]
+}

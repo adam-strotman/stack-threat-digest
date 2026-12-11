@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ThreatDigest — Active Security Threats, Simplified</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+        <span class="live-dot"></span>
+        <span>ThreatDigest</span>
+      </div>
+      <div class="nav-actions">
+        <span class="sync-label">Synced 2026-12-11</span>
+        <button id="themeToggleBtn" type="button" class="btn-ghost">Light Mode</button>
+        <button id="openAlertsBtn" type="button" class="btn-primary">Email Alerts</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="hero">
+      <h1>Active Security Threats, Simplified</h1>
+      <p>Every item below is a confirmed software flaw being actively exploited by attackers right now. Click the tools you use to filter out noise and see exactly what to update first.</p>
+    </header>
+
+    <details class="guide">
+      <summary>
+        <span>New here? How to read this dashboard in 15 seconds</span>
+        <span>▾</span>
+      </summary>
+      <div class="guide-grid">
+        <div class="guide-item">
+          <h3>1. Pick Your Tools</h3>
+          <p>Click the software you use (like Windows, Chrome, or Cisco). Everything updates instantly to show only threats that impact you.</p>
+        </div>
+        <div class="guide-item">
+          <h3>2. Start With Red Cards</h3>
+          <p><strong>CRITICAL — ACT NOW</strong> flags ransomware threats, emergency deadlines, and brand-new high-impact zero-days.</p>
+        </div>
+        <div class="guide-item">
+          <h3>3. Follow the Green Box</h3>
+          <p>Each card gives you a plain-English <strong>How to fix it</strong> action and a recommended deadline.</p>
+        </div>
+      </div>
+    </details>
+
+    <section class="panel">
+      <div class="panel-header">
+        <div class="panel-title">
+          <span>Your Tech Stack</span>
+          <span id="selectedCount" class="count-chip">Showing all</span>
+        </div>
+        <button id="clearStackBtn" type="button" class="btn-ghost">Reset Filters</button>
+      </div>
+      <div id="stackBar" class="pill-grid"></div>
+      <form id="addCustomForm" class="add-tool-row">
+        <input id="customToolInput" type="text" placeholder="Add another tool (e.g., WordPress, Jenkins, Zoom)..." />
+        <button type="submit" class="btn-ghost">+ Add</button>
+      </form>
+    </section>
+
+    <section class="kpi-grid">
+      <button type="button" class="kpi-btn active" data-filter="all">
+        <div class="kpi-label">All Active Threats</div>
+        <div class="kpi-hint">Confirmed exploited (90d)</div>
+        <div id="kpiAll" class="kpi-value">0</div>
+      </button>
+      <button type="button" class="kpi-btn" data-filter="critical">
+        <div class="kpi-label">Critical — Act Now</div>
+        <div class="kpi-hint">Zero-days, ransomware, urgent</div>
+        <div id="kpiCrit" class="kpi-value crit">0</div>
+      </button>
+      <button type="button" class="kpi-btn" data-filter="high">
+        <div class="kpi-label">High Priority</div>
+        <div class="kpi-hint">High-impact or recent flaws</div>
+        <div id="kpiHigh" class="kpi-value high">0</div>
+      </button>
+      <button type="button" class="kpi-btn" data-filter="ransomware">
+        <div class="kpi-label">Ransomware Linked</div>
+        <div class="kpi-hint">Used in active ransomware</div>
+        <div id="kpiRansom" class="kpi-value crit">0</div>
+      </button>
+    </section>
+
+    <div class="toolbar">
+      <div class="tabs">
+        <button id="tabVulns" type="button" class="tab-btn active">Active Threats (<span id="tabVulnsCount">0</span>)</button>
+        <button id="tabNews" type="button" class="tab-btn">Security News (<span id="tabNewsCount">0</span>)</button>
+      </div>
+      <div class="toolbar-right">
+        <input id="searchInput" type="search" placeholder="Search by product, vendor, or CVE..." />
+        <select id="sortSelect" aria-label="Sort threats">
+          <option value="priority">Sort: Most Urgent First</option>
+          <option value="newest">Sort: Most Recent</option>
+          <option value="due">Sort: Soonest Fix Deadline</option>
+        </select>
+      </div>
+    </div>
+
+    <section id="vulnList" class="card-list"></section>
+    <section id="newsList" class="card-list hidden"></section>
+  </main>
+
+  <dialog id="alertModal" class="modal">
+    <div class="modal-head">
+      <h2>Get Email Alerts</h2>
+      <button id="closeAlertsBtn" type="button" class="btn-ghost">✕</button>
+    </div>
+    <p id="modalStackSummary" class="kpi-hint"></p>
+    <form id="alertForm" class="modal-form">
+      <label>
+        Email Address
+        <input id="alertEmail" type="email" required placeholder="you@example.com" />
+      </label>
+      <label>
+        Delivery Schedule
+        <select id="alertFreq">
+          <option value="daily">Daily Morning Digest (7:00 AM CST)</option>
+          <option value="weekly">Weekly Summary (Mondays)</option>
+        </select>
+      </label>
+      <button type="submit" class="btn-primary">Save Alert Preferences</button>
+      <div id="alertStatus" class="status-msg"></div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
