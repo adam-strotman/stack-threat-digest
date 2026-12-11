@@ -124,16 +124,25 @@ function renderDashboard() {
     );
   }
 
+  const newsSource = document.getElementById("newsSourceSelect").value;
+  const newsSort = document.getElementById("newsSortSelect").value;
+
   const filteredNews = digestData.news
     .map((n) => {
-      const blob = n.title + " " + n.summary;
+      const blob = n.title + " " + n.summary + " " + n.source;
       const hits = matchesAny(blob, activeList);
-      return { ...n, hits, blobLower: blob.toLowerCase() };
+      const pubMs = Date.parse(n.pubDate || "") || 0;
+      return { ...n, hits, pubMs, blobLower: blob.toLowerCase() };
     })
     .filter((n) => {
+      if (newsSource !== "all" && n.source !== newsSource) return false;
       if (activeList.length > 0 && n.hits.length === 0) return false;
       if (query && !n.blobLower.includes(query)) return false;
       return true;
+    })
+    .sort((a, b) => {
+      if (newsSort === "matches") return b.hits.length - a.hits.length || b.pubMs - a.pubMs;
+      return b.pubMs - a.pubMs;
     });
 
   document.getElementById("tabVulnsCount").textContent = filteredVulns.length;
@@ -234,6 +243,7 @@ async function init() {
   document.getElementById("clearStackBtn").addEventListener("click", () => {
     selectedTools.clear();
     severityFilter = "all";
+    document.getElementById("newsSourceSelect").value = "all";
     saveState();
     renderPills();
     renderDashboard();
@@ -255,23 +265,46 @@ async function init() {
     }
   });
 
+  const sourceSelect = document.getElementById("newsSourceSelect");
+  const newsSortSelect = document.getElementById("newsSortSelect");
+  const vulnSortSelect = document.getElementById("sortSelect");
+  const searchInput = document.getElementById("searchInput");
+
+  const sources = [...new Set(digestData.news.map((n) => n.source).filter(Boolean))].sort();
+  sources.forEach((src) => {
+    const opt = document.createElement("option");
+    opt.value = src;
+    opt.textContent = "Source: " + src;
+    sourceSelect.appendChild(opt);
+  });
+
+  sourceSelect.addEventListener("change", renderDashboard);
+  newsSortSelect.addEventListener("change", renderDashboard);
+
   const tabVulns = document.getElementById("tabVulns");
   const tabNews = document.getElementById("tabNews");
   const vulnList = document.getElementById("vulnList");
   const newsList = document.getElementById("newsList");
 
-  tabVulns.addEventListener("click", () => {
-    tabVulns.classList.add("active");
-    tabNews.classList.remove("active");
-    vulnList.classList.remove("hidden");
-    newsList.classList.add("hidden");
-  });
+  function switchTab(tab) {
+    const isNews = tab === "news";
+    tabNews.classList.toggle("active", isNews);
+    tabVulns.classList.toggle("active", !isNews);
+    newsList.classList.toggle("hidden", !isNews);
+    vulnList.classList.toggle("hidden", isNews);
+    sourceSelect.classList.toggle("hidden", !isNews);
+    newsSortSelect.classList.toggle("hidden", !isNews);
+    vulnSortSelect.classList.toggle("hidden", isNews);
+    searchInput.placeholder = isNews
+      ? "Search news headlines, summaries, or sources..."
+      : "Search by product, vendor, or CVE...";
+  }
 
-  tabNews.addEventListener("click", () => {
-    tabNews.classList.add("active");
-    tabVulns.classList.remove("active");
-    newsList.classList.remove("hidden");
-    vulnList.classList.add("hidden");
+  tabVulns.addEventListener("click", () => switchTab("vulns"));
+  tabNews.addEventListener("click", () => switchTab("news"));
+
+  document.querySelectorAll(".kpi-btn").forEach((btn) => {
+    btn.addEventListener("click", () => switchTab("vulns"));
   });
 
   const modal = document.getElementById("alertModal");

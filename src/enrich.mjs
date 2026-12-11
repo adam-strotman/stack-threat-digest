@@ -37,7 +37,7 @@ export async function buildDigestData({ config, kevCatalog, rssItems }) {
       return !Number.isNaN(addedMs) && (now.getTime() - addedMs) <= cutoffMs;
     })
     .sort((a, b) => String(b.dateAdded).localeCompare(String(a.dateAdded)))
-    .slice(0, 120);
+    ;
 
   const cves = recentKev.map((v) => String(v.cveID).toUpperCase());
   const epssMap = await fetchEpssScores(cves);
@@ -68,6 +68,6 @@ export async function buildDigestData({ config, kevCatalog, rssItems }) {
     catalogVersion: kevCatalog.catalogVersion,
     defaultPills: config.defaultPills,
     vulnerabilities: enrichedKev,
-    news: rssItems.slice(0, 50)
+    news: rssItems.slice(0, 75)
   };
 }
