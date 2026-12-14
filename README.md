@@ -1,5 +1,7 @@
 # ThreatDigest — Stack-Aware Daily Vulnerability & Security Feed
 
+Live URL: https://stack-threat-digest.pages.dev/
+
 A zero-dependency, security-hardened static web app that aggregates confirmed actively exploited vulnerabilities (**CISA KEV**), 30-day exploitation probabilities (**FIRST EPSS**), and live cybersecurity news feeds—filtered interactively by the technologies you actually use.
 
 ## Key Features
