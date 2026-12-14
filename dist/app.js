@@ -170,7 +170,7 @@ function renderDashboard() {
           <div class="due-badge">Fix Recommended By: <strong>${esc(v.dueDate)}</strong></div>
         </div>
 
-        <h3 class="vuln-title">${esc(v.vendorProject)} — ${esc(v.product)}</h3>
+        <h3 class="vuln-title">${(v.vendorProject || "").toLowerCase() === (v.product || "").toLowerCase() ? esc(v.vendorProject) : esc(v.vendorProject) + " — " + esc(v.product)}</h3>
         <p class="vuln-desc">${esc(v.shortDescription)}</p>
 
         <div class="signal-row">

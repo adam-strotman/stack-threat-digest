@@ -25,7 +25,6 @@ export function scoreVulnerability(v, nowMs = Date.now()) {
   if (
     isRansomware ||
     isEmergencyWindow ||
-    isImminentDue ||
     percentile >= 0.95 ||
     epss >= 0.5 ||
     (isNewKev && hasCriticalImpact)
@@ -35,7 +34,7 @@ export function scoreVulnerability(v, nowMs = Date.now()) {
     if (isEmergencyWindow) reasons.push("Emergency CISA Deadline");
     if (isImminentDue) reasons.push("Patch Due Within 5 Days");
     if (isNewKev && hasCriticalImpact) reasons.push("New Critical Zero-Day");
-    if (percentile >= 0.95 || epss >= 0.5) reasons.push("Top 5% Exploit Risk");
+    if (epss >= 0.75) reasons.push("Top 5% Exploit Risk");
 
     return {
       tier: 3,
