@@ -62,7 +62,7 @@ export function scoreVulnerability(v, nowMs = Date.now()) {
   return {
     tier: 1,
     level: "elevated",
-    label: isOverdue ? "ACTIVE EXPLOIT — PAST DUE" : "ACTIVE EXPLOIT",
+    label: "CONFIRMED EXPLOIT",
     reason: isOverdue ? "Federal deadline passed" : "Confirmed exploited in the wild",
     isOverdue
   };

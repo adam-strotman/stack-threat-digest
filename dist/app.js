@@ -97,17 +97,20 @@ function renderDashboard() {
   // Update KPI counts before applying KPI filter
   const critCount = baseVulns.filter((v) => v.score.level === "critical").length;
   const highCount = baseVulns.filter((v) => v.score.level === "high").length;
+  const elevCount = baseVulns.filter((v) => v.score.level === "elevated").length;
   const ransomCount = baseVulns.filter((v) => v.knownRansomwareCampaignUse === "Known").length;
 
   document.getElementById("kpiAll").textContent = baseVulns.length;
   document.getElementById("kpiCrit").textContent = critCount;
   document.getElementById("kpiHigh").textContent = highCount;
+  document.getElementById("kpiElev").textContent = elevCount;
   document.getElementById("kpiRansom").textContent = ransomCount;
 
   // Apply clickable KPI filter
   let filteredVulns = baseVulns.filter((v) => {
     if (severityFilter === "critical") return v.score.level === "critical";
     if (severityFilter === "high") return v.score.level === "high";
+    if (severityFilter === "elevated") return v.score.level === "elevated";
     if (severityFilter === "ransomware") return v.knownRansomwareCampaignUse === "Known";
     return true;
   });

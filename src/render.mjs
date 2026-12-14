@@ -269,7 +269,7 @@ details.guide summary::-webkit-details-marker { display: none; }
 /* Clickable KPI Grid */
 .kpi-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
   gap: 12px;
   margin-bottom: 22px;
 }
@@ -289,6 +289,7 @@ details.guide summary::-webkit-details-marker { display: none; }
 .kpi-value { font-size: 1.85rem; font-weight: 800; letter-spacing: -0.03em; }
 .kpi-value.crit { color: var(--crit); }
 .kpi-value.high { color: var(--high); }
+.kpi-value.elev { color: var(--elev); }
 
 /* Toolbar */
 .toolbar {
@@ -585,17 +586,20 @@ function renderDashboard() {
   // Update KPI counts before applying KPI filter
   const critCount = baseVulns.filter((v) => v.score.level === "critical").length;
   const highCount = baseVulns.filter((v) => v.score.level === "high").length;
+  const elevCount = baseVulns.filter((v) => v.score.level === "elevated").length;
   const ransomCount = baseVulns.filter((v) => v.knownRansomwareCampaignUse === "Known").length;
 
   document.getElementById("kpiAll").textContent = baseVulns.length;
   document.getElementById("kpiCrit").textContent = critCount;
   document.getElementById("kpiHigh").textContent = highCount;
+  document.getElementById("kpiElev").textContent = elevCount;
   document.getElementById("kpiRansom").textContent = ransomCount;
 
   // Apply clickable KPI filter
   let filteredVulns = baseVulns.filter((v) => {
     if (severityFilter === "critical") return v.score.level === "critical";
     if (severityFilter === "high") return v.score.level === "high";
+    if (severityFilter === "elevated") return v.score.level === "elevated";
     if (severityFilter === "ransomware") return v.knownRansomwareCampaignUse === "Known";
     return true;
   });
@@ -922,6 +926,11 @@ init();
         <div class="kpi-label">High Priority</div>
         <div class="kpi-hint">High-impact or recent flaws</div>
         <div id="kpiHigh" class="kpi-value high">0</div>
+      </button>
+      <button type="button" class="kpi-btn" data-filter="elevated">
+        <div class="kpi-label">Confirmed Exploit</div>
+        <div class="kpi-hint">CISA KEV baseline threats</div>
+        <div id="kpiElev" class="kpi-value elev">0</div>
       </button>
       <button type="button" class="kpi-btn" data-filter="ransomware">
         <div class="kpi-label">Ransomware Linked</div>

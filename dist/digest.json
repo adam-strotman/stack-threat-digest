@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:46:15.274Z",
+  "generatedAt": "2026-12-14T21:59:47.406Z",
   "organization": "ThreatDigest",
   "catalogVersion": "2026.12.11",
   "defaultPills": [
@@ -1709,6 +1709,13 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "pubDate": "Mon, 14 Dec 2026 16:56:54 -0500",
+      "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]"
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Official Windows Mailbird installer compromised to push malware",
       "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
       "pubDate": "Mon, 14 Dec 2026 15:59:49 -0500",
@@ -1804,13 +1811,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
       "pubDate": "Fri, 11 Dec 2026 15:16:48 -0500",
       "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-      "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-      "pubDate": "Fri, 11 Dec 2026 14:28:28 -0500",
-      "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]"
     },
     {
       "source": "The Hacker News",
