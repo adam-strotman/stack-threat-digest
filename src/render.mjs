@@ -106,6 +106,7 @@ body {
   background: var(--ok);
   box-shadow: 0 0 0 4px var(--ok-bg);
 }
+.nav-inner{flex-wrap:wrap}.suite-nav{display:flex;align-items:center;gap:4px;background:var(--surface-hover,#f1f5f9);border:1px solid var(--border,#e2e8f0);padding:3px;border-radius:999px}.suite-link{text-decoration:none;color:var(--text-muted,#475569);font-size:.82rem;font-weight:600;padding:5px 12px;border-radius:999px;transition:background .15s,color .15s}.suite-link:hover{color:var(--text,#0f172a)}.suite-link.active{background:var(--surface,#fff);color:var(--primary,#2563eb);box-shadow:0 1px 2px rgba(15,23,42,.08)}
 .nav-actions {
   display: flex;
   align-items: center;
@@ -851,6 +852,11 @@ init();
         <span class="live-dot"></span>
         <span>ThreatDigest</span>
       </div>
+      <nav class="suite-nav" aria-label="Security Suite">
+        <a href="https://stack-threat-digest.pages.dev" class="suite-link active">ThreatDigest</a>
+        <a href="https://url-threat-brief.pages.dev" class="suite-link">ThreatBrief</a>
+        <a href="https://agent-gate-d7o.pages.dev" class="suite-link">AgentGate</a>
+      </nav>
       <div class="nav-actions">
         <span class="sync-label">Synced ${escapeHtml(syncDate)}</span>
         <button id="themeToggleBtn" type="button" class="btn-ghost">Light Mode</button>
