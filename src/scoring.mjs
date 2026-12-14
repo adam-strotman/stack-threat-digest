@@ -24,10 +24,7 @@ export function scoreVulnerability(v, nowMs = Date.now()) {
   // Tier 3: CRITICAL — ACT NOW
   if (
     isRansomware ||
-    isEmergencyWindow ||
-    percentile >= 0.95 ||
-    epss >= 0.5 ||
-    (isNewKev && hasCriticalImpact)
+    epss >= 0.75 || (isNewKev && hasCriticalImpact)
   ) {
     const reasons = [];
     if (isRansomware) reasons.push("Used in Ransomware");
