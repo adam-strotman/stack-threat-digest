@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T21:35:54.583Z",
+  "generatedAt": "2026-12-22T19:52:14.499Z",
   "organization": "ThreatDigest",
-  "catalogVersion": "2026.12.18",
+  "catalogVersion": "2026.12.22",
   "defaultPills": [
     "Windows",
     "Linux",
@@ -94,7 +94,7 @@
       "vulnerabilityName": "Vercel Next.js Improper Authorization Vulnerability",
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-19",
-      "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
       "epss": 0.99705,
@@ -150,7 +150,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
       "epss": 0.9881,
-      "percentile": 0.99927
+      "percentile": 0.99928
     },
     {
       "cve": "CVE-2016-3081",
@@ -215,7 +215,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Multiple Atlassian products (Bitbucket Data Center ,Confluence Data Center, Jira Service Management Data Center, Jira Software Data Center, Bamboo Data Center, Crowd Data Center, Crucible and Fisheye) contain a files or directories accessible to external parties vulnerability which could allow an unauthenticated attacker to access specific files within the web application root directory in affected versions.",
       "epss": 0.90952,
-      "percentile": 0.9981
+      "percentile": 0.99811
     },
     {
       "cve": "CVE-2026-123158",
@@ -267,7 +267,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
       "epss": 0.86046,
-      "percentile": 0.99735
+      "percentile": 0.99736
     },
     {
       "cve": "CVE-2026-105133",
@@ -306,7 +306,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.",
       "epss": 0.84032,
-      "percentile": 0.99699
+      "percentile": 0.997
     },
     {
       "cve": "CVE-2026-145705",
@@ -319,7 +319,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
       "epss": 0.80786,
-      "percentile": 0.9964
+      "percentile": 0.99641
     },
     {
       "cve": "CVE-2026-5430",
@@ -332,7 +332,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "WSO2 API Control Plane, API Manager, Traffic Manager & Universal Gateway contain a path traversal vulnerability that could allow for unrestricted file upload and lead to remote code execution.",
       "epss": 0.80118,
-      "percentile": 0.99628
+      "percentile": 0.99629
     },
     {
       "cve": "CVE-2026-133968",
@@ -345,7 +345,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
       "epss": 0.78206,
-      "percentile": 0.99593
+      "percentile": 0.99594
     },
     {
       "cve": "CVE-2026-132165",
@@ -358,7 +358,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
       "epss": 0.77298,
-      "percentile": 0.99571
+      "percentile": 0.99572
     },
     {
       "cve": "CVE-2026-116606",
@@ -371,7 +371,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration. This vulnerability can be chained with CVE-2026-111560.",
       "epss": 0.77091,
-      "percentile": 0.99566
+      "percentile": 0.99567
     },
     {
       "cve": "CVE-2026-110447",
@@ -397,7 +397,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Citrix NetScaler ADC and NetScaler Gateway contain an improper restriction of operations within the bounds of a memory buffer vulnerability that could allow for remote code execution or denial of service",
       "epss": 0.76566,
-      "percentile": 0.99555
+      "percentile": 0.99556
     },
     {
       "cve": "CVE-2026-97229",
@@ -410,7 +410,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability that could allow an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration, due to insufficient regular expression validation.",
       "epss": 0.76447,
-      "percentile": 0.99554
+      "percentile": 0.99555
     },
     {
       "cve": "CVE-2026-142383",
@@ -423,7 +423,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
       "epss": 0.75921,
-      "percentile": 0.99542
+      "percentile": 0.99543
     },
     {
       "cve": "CVE-2026-48356",
@@ -449,7 +449,20 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
       "epss": 0.71864,
-      "percentile": 0.99448
+      "percentile": 0.99449
+    },
+    {
+      "cve": "CVE-2026-120705",
+      "vendorProject": "OSGeo",
+      "product": "GeoServer",
+      "vulnerabilityName": "OSGeo GeoServer XML Injection Vulnerability",
+      "dateAdded": "2026-11-27",
+      "dueDate": "2026-11-30",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+      "epss": 0.71814,
+      "percentile": 0.99447
     },
     {
       "cve": "CVE-2026-136858",
@@ -462,7 +475,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
       "epss": 0.685,
-      "percentile": 0.99361
+      "percentile": 0.99362
     },
     {
       "cve": "CVE-2026-111560",
@@ -488,7 +501,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Cisco Catalyst SD-WAN Manager contains a hex encoding vulnerability that could allow an unauthenticated, remote attacker to access an affected system with privileges of the admin user due to improper handling of URI encoding in an HTTP request.",
       "epss": 0.63987,
-      "percentile": 0.99259
+      "percentile": 0.9926
     },
     {
       "cve": "CVE-2026-102764",
@@ -501,7 +514,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "BeyondTrust Remote Support contains an authentication bypass by spoofing vulnerability that could allow a remote attacker to perform file operations on the appliance.",
       "epss": 0.60662,
-      "percentile": 0.99187
+      "percentile": 0.99188
     },
     {
       "cve": "CVE-2026-140097",
@@ -527,7 +540,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "WordPress WordPress Core contains a time-of-check time-of-use (TOCTOU) race condition vulnerability that could allow unauthenticated attackers to execute code on the server during the upgrade window. This is due to predictable, web-accessible staging paths used during full-package core upgrades.",
       "epss": 0.57072,
-      "percentile": 0.99111
+      "percentile": 0.99112
     },
     {
       "cve": "CVE-2026-61500",
@@ -540,7 +553,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
       "epss": 0.55588,
-      "percentile": 0.99081
+      "percentile": 0.99082
     },
     {
       "cve": "CVE-2026-136716",
@@ -553,7 +566,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
       "epss": 0.55343,
-      "percentile": 0.99077
+      "percentile": 0.99078
     },
     {
       "cve": "CVE-2026-129448",
@@ -579,7 +592,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Zammad GmbH Zammad contains a session fixation vulnerability that can lead to remote code execution as the zammad user. This vulnerability can be chained with CVE-2026-102490.",
       "epss": 0.49915,
-      "percentile": 0.98955
+      "percentile": 0.98956
     },
     {
       "cve": "CVE-2026-104286",
@@ -592,7 +605,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Fortinet FortiMail contains a path traversal and an improper neutralization of NULL byte or NULL character vulnerability that may allow an unauthenticated attacker to write arbitrary files on the underlying system via crafted HTTP or HTTPS requests.",
       "epss": 0.48443,
-      "percentile": 0.98925
+      "percentile": 0.98926
     },
     {
       "cve": "CVE-2026-116779",
@@ -605,20 +618,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution.",
       "epss": 0.43693,
-      "percentile": 0.98806
-    },
-    {
-      "cve": "CVE-2026-120705",
-      "vendorProject": "OSGeo",
-      "product": "GeoServer",
-      "vulnerabilityName": "OSGeo GeoServer XML Injection Vulnerability",
-      "dateAdded": "2026-11-27",
-      "dueDate": "2026-11-30",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
-      "epss": 0.39686,
-      "percentile": 0.98689
+      "percentile": 0.98808
     },
     {
       "cve": "CVE-2026-129243",
@@ -631,7 +631,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
       "epss": 0.39579,
-      "percentile": 0.98684
+      "percentile": 0.98686
     },
     {
       "cve": "CVE-2026-90817",
@@ -644,7 +644,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server. An attacker could exploit this via crafted HTTP requests that access an unintended controller route from a public survey context and supply a crafted file-path or stream parameter during data import processing. Exploitation requires knowledge of a valid public survey hash.",
       "epss": 0.37584,
-      "percentile": 0.98608
+      "percentile": 0.98609
     },
     {
       "cve": "CVE-2026-67279",
@@ -657,7 +657,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Mikrotik RouterOS contains an improper enforcement of behavioral workflow vulnerability that could allow an unauthenticated client to open a session channel and send an exec request. This vulnerability can be chained to achieve unauthenticated exploitation of CVE-2026-86060.",
       "epss": 0.35599,
-      "percentile": 0.98536
+      "percentile": 0.98538
     },
     {
       "cve": "CVE-2026-96656",
@@ -670,7 +670,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Plex Media Server contains an external control of file name or path vulnerability which can allow an admin user to write arbitrary files that may be executed on load. This vulnerability can be chained with CVE-2026-96652, CVE-2026-96654, and CVE-2026-96655.",
       "epss": 0.35508,
-      "percentile": 0.98532
+      "percentile": 0.98534
     },
     {
       "cve": "CVE-2026-142119",
@@ -683,7 +683,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
       "epss": 0.34091,
-      "percentile": 0.98477
+      "percentile": 0.98479
     },
     {
       "cve": "CVE-2026-133469",
@@ -696,7 +696,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
       "epss": 0.33324,
-      "percentile": 0.98449
+      "percentile": 0.98451
     },
     {
       "cve": "CVE-2026-145693",
@@ -709,7 +709,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
       "epss": 0.30282,
-      "percentile": 0.98308
+      "percentile": 0.98311
     },
     {
       "cve": "CVE-2023-25915",
@@ -722,7 +722,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
       "epss": 0.28316,
-      "percentile": 0.9821
+      "percentile": 0.98212
     },
     {
       "cve": "CVE-2023-45648",
@@ -735,7 +735,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
       "epss": 0.27812,
-      "percentile": 0.98183
+      "percentile": 0.98185
     },
     {
       "cve": "CVE-2026-86950",
@@ -748,7 +748,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Apple iOS, macOS, and iPadOS contain an out-of-bounds write vulnerability in CoreGraphics that may lead to arbitrary code execution.",
       "epss": 0.27372,
-      "percentile": 0.98154
+      "percentile": 0.98157
     },
     {
       "cve": "CVE-2025-54249",
@@ -761,7 +761,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
       "epss": 0.25785,
-      "percentile": 0.98067
+      "percentile": 0.9807
     },
     {
       "cve": "CVE-2026-124194",
@@ -774,7 +774,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Microsoft Office Outlook contains a missing user interaction for potentially unsafe action vulnerability that allows an unauthorized attacker to perform spoofing over a network.",
       "epss": 0.24894,
-      "percentile": 0.9801
+      "percentile": 0.98013
     },
     {
       "cve": "CVE-2026-46300",
@@ -787,7 +787,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Linux Kernel contains a missing initialization of a variable vulnerability that could allow for unintended modification of page-cache-backed data via failure to preserve the shared-fragment marker during socket buffer coalescing, causing ESP input processing to decrypt shared fragments in place. This vulnerability can be chained with CVE-2026-109618 and CVE-2026-109619 to implant PHP webshells and run commands as root.",
       "epss": 0.23941,
-      "percentile": 0.97938
+      "percentile": 0.97942
     },
     {
       "cve": "CVE-2023-25914",
@@ -800,7 +800,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
       "epss": 0.22055,
-      "percentile": 0.97782
+      "percentile": 0.97785
     },
     {
       "cve": "CVE-2026-96654",
@@ -813,7 +813,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Plex Media Server contains an improper neutralization of encoded URI schemes in a web page vulnerability that could allow an attacker to call other plugins' functions and supply their own parameters. This vulnerability can be chained with CVE-2026-96652, CVE-2026-96655, and CVE-2026-96656.",
       "epss": 0.21748,
-      "percentile": 0.97754
+      "percentile": 0.97756
     },
     {
       "cve": "CVE-2026-96652",
@@ -826,7 +826,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Plex Media Server contains a server-side request forgery (SSRF) vulnerability which could allow an attacker using any X-Plex-Token value to include a full URL in the 'protocol' parameter and force the Plex server to POST to the attacker's chosen destination. This vulnerability can be chained with CVE-2026-96654, CVE-2026-96655, and CVE-2026-96656.",
       "epss": 0.20633,
-      "percentile": 0.97646
+      "percentile": 0.97649
     },
     {
       "cve": "CVE-2026-102895",
@@ -839,7 +839,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/inference-backends/from-yaml.",
       "epss": 0.2014,
-      "percentile": 0.97585
+      "percentile": 0.97589
     },
     {
       "cve": "CVE-2024-37152",
@@ -852,7 +852,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
       "epss": 0.20011,
-      "percentile": 0.97571
+      "percentile": 0.97574
     },
     {
       "cve": "CVE-2026-96655",
@@ -865,7 +865,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Plex Media Server contains a server-side request forgery (SSRF) vulnerability that could allow an authenticated user to request arbitrary internal or external addresses via the '/video/:/transcode/universal' path parameter. This vulnerability can be chained with CVE-2026-96652, CVE-2026-96654, and CVE-2026-96656.",
       "epss": 0.17936,
-      "percentile": 0.9733
+      "percentile": 0.97334
     },
     {
       "cve": "CVE-2025-4388",
@@ -878,7 +878,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
       "epss": 0.17143,
-      "percentile": 0.9724
+      "percentile": 0.97243
     },
     {
       "cve": "CVE-2026-145717",
@@ -891,7 +891,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
       "epss": 0.13865,
-      "percentile": 0.96714
+      "percentile": 0.96717
     },
     {
       "cve": "CVE-2026-123890",
@@ -904,7 +904,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and gain unauthorized access to the system.",
       "epss": 0.13788,
-      "percentile": 0.96699
+      "percentile": 0.96702
     },
     {
       "cve": "CVE-2026-96951",
@@ -917,7 +917,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Microsoft Windows Shell contains a command injection vulnerability that allows an unauthorized attacker to bypass a security feature over a network.",
       "epss": 0.13093,
-      "percentile": 0.96553
+      "percentile": 0.96557
     },
     {
       "cve": "CVE-2026-133323",
@@ -930,7 +930,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
       "epss": 0.12422,
-      "percentile": 0.96417
+      "percentile": 0.96422
     },
     {
       "cve": "CVE-2026-102490",
@@ -943,7 +943,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Zammad GmbH Zammad contains an improper privilege management vulnerability that can allow the local zammad user to escalate privileges to root. This vulnerability can be chained with CVE-2026-102489.",
       "epss": 0.12304,
-      "percentile": 0.96394
+      "percentile": 0.96398
     },
     {
       "cve": "CVE-2026-115731",
@@ -956,7 +956,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code on the Puppet Server as the service user by submitting a report containing a crafted rich-data type through a PUT request. If the certificate authority automatically signs requests without strong verification, an unauthenticated network attacker can obtain a valid certificate and exploit the vulnerability.",
       "epss": 0.12274,
-      "percentile": 0.96386
+      "percentile": 0.96391
     },
     {
       "cve": "CVE-2026-139934",
@@ -969,7 +969,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
       "epss": 0.11676,
-      "percentile": 0.96266
+      "percentile": 0.9627
     },
     {
       "cve": "CVE-2026-88779",
@@ -982,7 +982,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Citrix NetScaler ADC (formerly Citrix ADC) and Citrix NetScaler Gateway (formerly Citrix Gateway) contain an improper restriction of operations within the bounds of a memory buffer vulnerability that could allow for a denial of service.",
       "epss": 0.11406,
-      "percentile": 0.96209
+      "percentile": 0.96214
     },
     {
       "cve": "CVE-2026-147577",
@@ -995,7 +995,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
       "epss": 0.10608,
-      "percentile": 0.96018
+      "percentile": 0.96023
     },
     {
       "cve": "CVE-2026-86934",
@@ -1008,7 +1008,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
       "epss": 0.10487,
-      "percentile": 0.95987
+      "percentile": 0.95992
     },
     {
       "cve": "CVE-2026-114713",
@@ -1021,7 +1021,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "UnrealIRCd UnrealIRCd contains an improper neutralization of delimiters vulnerability that allows any user on a network with two or more linked servers to inject server-to-server commands that are executed with server authority.",
       "epss": 0.10202,
-      "percentile": 0.959
+      "percentile": 0.95906
     },
     {
       "cve": "CVE-2026-131530",
@@ -1034,7 +1034,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
       "epss": 0.10178,
-      "percentile": 0.95893
+      "percentile": 0.959
     },
     {
       "cve": "CVE-2026-65660",
@@ -1047,7 +1047,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Microsoft SharePoint contains a code injection vulnerability which could allow an authorized attacker to execute code over a network.",
       "epss": 0.09852,
-      "percentile": 0.95792
+      "percentile": 0.95798
     },
     {
       "cve": "CVE-2026-131524",
@@ -1060,7 +1060,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
       "epss": 0.09849,
-      "percentile": 0.9579
+      "percentile": 0.95796
     },
     {
       "cve": "CVE-2026-114625",
@@ -1073,7 +1073,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Arista VeloCloud Orchestrator on-prem contains a SQL injection vulnerability that may allow a remote attacker to access privileged internal functionality and impact the VCO host. Successful exploitation may compromise the confidentiality, integrity, and availability of the orchestrator and data managed by the orchestrator.",
       "epss": 0.09014,
-      "percentile": 0.95516
+      "percentile": 0.95522
     },
     {
       "cve": "CVE-2026-76418",
@@ -1086,7 +1086,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software contains an unchecked return value to NULL pointer dereference vulnerability that could allow an unauthenticated, remote attacker to cause the device to reload unexpectedly, resulting in a denial of service (DoS) condition.",
       "epss": 0.08981,
-      "percentile": 0.95505
+      "percentile": 0.95511
     },
     {
       "cve": "CVE-2026-19868",
@@ -1099,7 +1099,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).",
       "epss": 0.0804,
-      "percentile": 0.95053
+      "percentile": 0.95061
     },
     {
       "cve": "CVE-2026-118527",
@@ -1112,7 +1112,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-111357.",
       "epss": 0.07772,
-      "percentile": 0.94923
+      "percentile": 0.94931
     },
     {
       "cve": "CVE-2026-76519",
@@ -1125,7 +1125,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Cisco Secure Email Gateway contains a relative path traversal vulnerability that could allow an unauthenticated, remote attacker to write arbitrary files on the underlying operating system.",
       "epss": 0.06616,
-      "percentile": 0.94179
+      "percentile": 0.94187
     },
     {
       "cve": "CVE-2026-125350",
@@ -1138,7 +1138,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Google Chromium contains a use-after-free vulnerability in the XML component that could allow a remote attacker to execute arbitrary code inside the sandbox via a specially crafted webpage. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
       "epss": 0.06511,
-      "percentile": 0.94096
+      "percentile": 0.94104
     },
     {
       "cve": "CVE-2026-144435",
@@ -1151,7 +1151,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
       "epss": 0.05105,
-      "percentile": 0.92782
+      "percentile": 0.92791
     },
     {
       "cve": "CVE-2025-41450",
@@ -1164,7 +1164,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
       "epss": 0.05092,
-      "percentile": 0.92769
+      "percentile": 0.92778
     },
     {
       "cve": "CVE-2026-87887",
@@ -1177,7 +1177,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
       "epss": 0.04853,
-      "percentile": 0.92458
+      "percentile": 0.92469
     },
     {
       "cve": "CVE-2024-38474",
@@ -1190,7 +1190,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
       "epss": 0.04449,
-      "percentile": 0.91883
+      "percentile": 0.91894
     },
     {
       "cve": "CVE-2026-0342",
@@ -1203,7 +1203,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
       "epss": 0.04342,
-      "percentile": 0.91691
+      "percentile": 0.91702
     },
     {
       "cve": "CVE-2026-131914",
@@ -1216,7 +1216,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
       "epss": 0.04238,
-      "percentile": 0.91521
+      "percentile": 0.91531
     },
     {
       "cve": "CVE-2026-146888",
@@ -1228,8 +1228,8 @@
       "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-      "epss": 0.0408,
-      "percentile": 0.91225
+      "epss": 0.03843,
+      "percentile": 0.90697
     },
     {
       "cve": "CVE-2023-22894",
@@ -1242,7 +1242,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Strapi contains a cleartext storage of sensitive information vulnerability that could allow attackers with access to the admin panel to discover sensitive user details via the query filter. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version. This vulnerability can be chained with CVE-2023-22621 to achieve remote code execution.",
       "epss": 0.03753,
-      "percentile": 0.90469
+      "percentile": 0.9048
     },
     {
       "cve": "CVE-2025-4576",
@@ -1255,7 +1255,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
       "epss": 0.03507,
-      "percentile": 0.89802
+      "percentile": 0.89814
     },
     {
       "cve": "CVE-2026-152079",
@@ -1267,34 +1267,8 @@
       "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "epss": 0.03502,
-      "percentile": 0.89787
-    },
-    {
-      "cve": "CVE-2026-146859",
-      "vendorProject": "Mitel",
-      "product": "MiCollab",
-      "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
-      "dateAdded": "2026-12-18",
-      "dueDate": "2026-12-21",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
-      "epss": 0.03403,
-      "percentile": 0.89492
-    },
-    {
-      "cve": "CVE-2026-155112",
-      "vendorProject": "Mitel",
-      "product": "MiCollab",
-      "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
-      "dateAdded": "2026-12-18",
-      "dueDate": "2026-12-21",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
-      "epss": 0.03292,
-      "percentile": 0.89142
+      "epss": 0.03462,
+      "percentile": 0.89681
     },
     {
       "cve": "CVE-2026-123039",
@@ -1307,7 +1281,33 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway, and Security Management Server contain an incorrect permissions assignment for critical resources vulnerability when the Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root.",
       "epss": 0.03269,
-      "percentile": 0.89061
+      "percentile": 0.89076
+    },
+    {
+      "cve": "CVE-2026-146859",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "epss": 0.03163,
+      "percentile": 0.88703
+    },
+    {
+      "cve": "CVE-2026-155112",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+      "epss": 0.03128,
+      "percentile": 0.88573
     },
     {
       "cve": "CVE-2024-10441",
@@ -1320,7 +1320,20 @@
       "knownRansomwareCampaignUse": "Known",
       "shortDescription": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
       "epss": 0.0309,
-      "percentile": 0.88419
+      "percentile": 0.88432
+    },
+    {
+      "cve": "CVE-2026-133146",
+      "vendorProject": "Ping Identity",
+      "product": "PingAM",
+      "vulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "dateAdded": "2026-12-17",
+      "dueDate": "2026-12-20",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+      "epss": 0.02874,
+      "percentile": 0.87582
     },
     {
       "cve": "CVE-2022-26771",
@@ -1333,7 +1346,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
       "epss": 0.028,
-      "percentile": 0.87232
+      "percentile": 0.87246
     },
     {
       "cve": "CVE-2026-151754",
@@ -1346,20 +1359,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
       "epss": 0.02784,
-      "percentile": 0.8716
-    },
-    {
-      "cve": "CVE-2026-133146",
-      "vendorProject": "Ping Identity",
-      "product": "PingAM",
-      "vulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "dateAdded": "2026-12-17",
-      "dueDate": "2026-12-20",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
-      "epss": 0.02714,
-      "percentile": 0.86814
+      "percentile": 0.87174
     },
     {
       "cve": "CVE-2026-76466",
@@ -1372,7 +1372,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database service.",
       "epss": 0.02697,
-      "percentile": 0.86733
+      "percentile": 0.86748
     },
     {
       "cve": "CVE-2026-20320",
@@ -1385,7 +1385,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Cisco BroadWorks contains an improper restriction of XML external entity reference vulnerability that could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system.",
       "epss": 0.02678,
-      "percentile": 0.86634
+      "percentile": 0.86648
     },
     {
       "cve": "CVE-2026-23871",
@@ -1398,7 +1398,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
       "epss": 0.02656,
-      "percentile": 0.86516
+      "percentile": 0.86531
     },
     {
       "cve": "CVE-2026-106931",
@@ -1411,7 +1411,20 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "EG Secure Solutions SiteGuard Server Edition contains an OS command injection vulnerability which may allow an attacker to execute arbitrary OS commands with root or SYSTEM privileges on the system running the affected product.",
       "epss": 0.02528,
-      "percentile": 0.85748
+      "percentile": 0.85763
+    },
+    {
+      "cve": "CVE-2026-146868",
+      "vendorProject": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "vulnerabilityName": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "epss": 0.02451,
+      "percentile": 0.85276
     },
     {
       "cve": "CVE-2026-0322",
@@ -1424,7 +1437,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Palo Alto Networks PAN-OS contains a code injection vulnerability that could allow an authenticated attacker with network access to execute arbitrary code with root privileges on the firewall.",
       "epss": 0.02365,
-      "percentile": 0.84704
+      "percentile": 0.84722
     },
     {
       "cve": "CVE-2022-32793",
@@ -1437,20 +1450,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
       "epss": 0.02247,
-      "percentile": 0.83854
-    },
-    {
-      "cve": "CVE-2026-146868",
-      "vendorProject": "Mitel",
-      "product": "MiCollab and MiVoice",
-      "vulnerabilityName": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "dateAdded": "2026-12-18",
-      "dueDate": "2026-12-21",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
-      "epss": 0.02095,
-      "percentile": 0.82689
+      "percentile": 0.83869
     },
     {
       "cve": "CVE-2024-25608",
@@ -1463,7 +1463,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
       "epss": 0.02058,
-      "percentile": 0.82358
+      "percentile": 0.82376
     },
     {
       "cve": "CVE-2024-3157",
@@ -1476,7 +1476,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
       "epss": 0.01891,
-      "percentile": 0.80735
+      "percentile": 0.80756
     },
     {
       "cve": "CVE-2026-134624",
@@ -1489,7 +1489,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
       "epss": 0.0186,
-      "percentile": 0.80406
+      "percentile": 0.80429
     },
     {
       "cve": "CVE-2026-103406",
@@ -1502,7 +1502,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
       "epss": 0.01822,
-      "percentile": 0.79972
+      "percentile": 0.79994
     },
     {
       "cve": "CVE-2026-155111",
@@ -1514,8 +1514,8 @@
       "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
-      "epss": 0.01771,
-      "percentile": 0.79372
+      "epss": 0.01739,
+      "percentile": 0.78998
     },
     {
       "cve": "CVE-2026-154269",
@@ -1528,20 +1528,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
       "epss": 0.01687,
-      "percentile": 0.78309
-    },
-    {
-      "cve": "CVE-2026-146857",
-      "vendorProject": "Mitel",
-      "product": "MiCollab",
-      "vulnerabilityName": "Mitel MiCollab SQL Injection Vulnerability",
-      "dateAdded": "2026-12-18",
-      "dueDate": "2026-12-21",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
-      "epss": 0.01649,
-      "percentile": 0.77842
+      "percentile": 0.78331
     },
     {
       "cve": "CVE-2026-58073",
@@ -1554,7 +1541,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
       "epss": 0.0163,
-      "percentile": 0.77563
+      "percentile": 0.77587
     },
     {
       "cve": "CVE-2025-46337",
@@ -1567,20 +1554,20 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
       "epss": 0.01602,
-      "percentile": 0.77167
+      "percentile": 0.77191
     },
     {
-      "cve": "CVE-2026-146879",
-      "vendorProject": "Mitel",
-      "product": "MiCollab",
-      "vulnerabilityName": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-      "dateAdded": "2026-12-18",
-      "dueDate": "2026-12-21",
+      "cve": "CVE-2026-138442",
+      "vendorProject": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "vulnerabilityName": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "dateAdded": "2026-12-22",
+      "dueDate": "2026-12-25",
       "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
-      "epss": 0.01572,
-      "percentile": 0.76767
+      "shortDescription": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "epss": 0.01582,
+      "percentile": 0.7693
     },
     {
       "cve": "CVE-2026-133303",
@@ -1593,7 +1580,20 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
       "epss": 0.01551,
-      "percentile": 0.76482
+      "percentile": 0.76506
+    },
+    {
+      "cve": "CVE-2026-146857",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab SQL Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "epss": 0.01488,
+      "percentile": 0.75506
     },
     {
       "cve": "CVE-2026-58072",
@@ -1606,7 +1606,33 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
       "epss": 0.01444,
-      "percentile": 0.74719
+      "percentile": 0.74745
+    },
+    {
+      "cve": "CVE-2025-42884",
+      "vendorProject": "SAP",
+      "product": "NetWeaver",
+      "vulnerabilityName": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
+      "dateAdded": "2026-11-20",
+      "dueDate": "2026-11-23",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations.",
+      "epss": 0.01379,
+      "percentile": 0.73654
+    },
+    {
+      "cve": "CVE-2026-146879",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+      "epss": 0.01376,
+      "percentile": 0.7359
     },
     {
       "cve": "CVE-2025-61624",
@@ -1619,7 +1645,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "FortiOS, FortiPAM, FortiProxy, and FortiSwitchManager contain a path traversal vulnerability that may allow an authenticated attacker with admin profile and at least read-write permissions to write or delete arbitrary files via specific CLI commands.",
       "epss": 0.01365,
-      "percentile": 0.73357
+      "percentile": 0.73381
     },
     {
       "cve": "CVE-2026-111793",
@@ -1632,7 +1658,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Openwave Messaging Limited Webtop Media Transcoder contains an incorrect resource transfer between spheres vulnerability that may allow an authenticated user to process and convert unintended document types if bypassing the Webmail experience.",
       "epss": 0.01316,
-      "percentile": 0.72351
+      "percentile": 0.72376
     },
     {
       "cve": "CVE-2026-120017",
@@ -1645,20 +1671,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
       "epss": 0.01303,
-      "percentile": 0.7208
-    },
-    {
-      "cve": "CVE-2025-42884",
-      "vendorProject": "SAP",
-      "product": "NetWeaver",
-      "vulnerabilityName": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
-      "dateAdded": "2026-11-20",
-      "dueDate": "2026-11-23",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations.",
-      "epss": 0.01243,
-      "percentile": 0.70845
+      "percentile": 0.72106
     },
     {
       "cve": "CVE-2026-133311",
@@ -1671,20 +1684,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged content.",
       "epss": 0.01128,
-      "percentile": 0.68078
-    },
-    {
-      "cve": "CVE-2026-152070",
-      "vendorProject": "Acronis",
-      "product": "Acronis Backup",
-      "vulnerabilityName": "Acronis Backup Improper Authorization Vulnerability",
-      "dateAdded": "2026-12-18",
-      "dueDate": "2027-01-01",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
-      "epss": 0.01124,
-      "percentile": 0.67986
+      "percentile": 0.68101
     },
     {
       "cve": "CVE-2026-132224",
@@ -1697,7 +1697,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result in attacker-controlled JavaScript being distributed through Optimizely-hosted assets and executed in browsers visiting affected customer websites.",
       "epss": 0.01121,
-      "percentile": 0.67927
+      "percentile": 0.67948
     },
     {
       "cve": "CVE-2024-27834",
@@ -1710,7 +1710,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication.",
       "epss": 0.01032,
-      "percentile": 0.65497
+      "percentile": 0.65522
     },
     {
       "cve": "CVE-2026-123218",
@@ -1723,7 +1723,20 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "IBM Aspera Faspex contains an incorrect authorization vulnerability that could allow an authenticated user to craft a specific message to bypass authorization, causing privilege escalations.",
       "epss": 0.01014,
-      "percentile": 0.65022
+      "percentile": 0.65044
+    },
+    {
+      "cve": "CVE-2026-152070",
+      "vendorProject": "Acronis",
+      "product": "Acronis Backup",
+      "vulnerabilityName": "Acronis Backup Improper Authorization Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2027-01-01",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
+      "epss": 0.01,
+      "percentile": 0.64627
     },
     {
       "cve": "CVE-2026-111357",
@@ -1736,7 +1749,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Ivanti Connect Secure contains a missing authentication for critical function vulnerability that could allow a local authenticated attacker to escalate their privileges. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-118527.",
       "epss": 0.00997,
-      "percentile": 0.64508
+      "percentile": 0.64532
     },
     {
       "cve": "CVE-2026-133324",
@@ -1749,7 +1762,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
       "epss": 0.00973,
-      "percentile": 0.63847
+      "percentile": 0.63867
     },
     {
       "cve": "CVE-2026-125160",
@@ -1762,7 +1775,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
       "epss": 0.0092,
-      "percentile": 0.62089
+      "percentile": 0.62113
     },
     {
       "cve": "CVE-2026-133275",
@@ -1775,7 +1788,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.",
       "epss": 0.00903,
-      "percentile": 0.61572
+      "percentile": 0.61592
     },
     {
       "cve": "CVE-2026-41709",
@@ -1788,7 +1801,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Broadcom VMWare ESX contains an insufficient logging vulnerability that could allow a malicious actor with admin access to perform certain operations without being logged.",
       "epss": 0.00901,
-      "percentile": 0.61508
+      "percentile": 0.61529
     },
     {
       "cve": "CVE-2026-41225",
@@ -1801,7 +1814,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
       "epss": 0.0086,
-      "percentile": 0.60329
+      "percentile": 0.60345
     },
     {
       "cve": "CVE-2026-52910",
@@ -1814,7 +1827,7 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
       "epss": 0.00668,
-      "percentile": 0.53591
+      "percentile": 0.53583
     },
     {
       "cve": "CVE-2026-155117",
@@ -1826,8 +1839,8 @@
       "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
-      "epss": 0.00642,
-      "percentile": 0.52408
+      "epss": 0.0057,
+      "percentile": 0.48649
     },
     {
       "cve": "CVE-2026-110936",
@@ -1840,7 +1853,20 @@
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Siemens Software Center contains an uncontrolled search path element vulnerability that could allow an authenticated local attacker to place a specially crafted DLL in a directory that the application searches, leading to arbitrary code execution with the privileges of the affected application.",
       "epss": 0.00459,
-      "percentile": 0.41356
+      "percentile": 0.41329
+    },
+    {
+      "cve": "CVE-2026-145459",
+      "vendorProject": "Apple",
+      "product": "iOS and iPadOS",
+      "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "dateAdded": "2026-12-22",
+      "dueDate": "2026-12-25",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "epss": 0.00355,
+      "percentile": 0.30893
     }
   ],
   "news": [
@@ -2021,7 +2047,63 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "pubDate": "Tue, 22 Dec 2026 13:50:58 -0500",
+      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "pubDate": "Tue, 22 Dec 2026 11:32:08 -0500",
+      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "pubDate": "Tue, 22 Dec 2026 10:36:47 -0500",
+      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "pubDate": "Tue, 22 Dec 2026 07:17:34 -0500",
+      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "pubDate": "Tue, 22 Dec 2026 06:11:31 -0500",
+      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "pubDate": "Tue, 22 Dec 2026 05:05:05 -0500",
+      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+      "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "pubDate": "Tue, 22 Dec 2026 04:01:11 -0500",
+      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "pubDate": "Mon, 21 Dec 2026 18:00:16 -0500",
+      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
       "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
       "pubDate": "Mon, 21 Dec 2026 16:02:55 -0500",
       "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]"
@@ -2069,60 +2151,74 @@
       "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]"
     },
     {
-      "source": "BleepingComputer",
-      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-      "pubDate": "Sun, 20 Dec 2026 22:53:54 -0500",
-      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]"
+      "source": "The Hacker News",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "pubDate": "Tue, 22 Dec 2026 23:12:41 +0530",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in "
     },
     {
-      "source": "BleepingComputer",
-      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-      "pubDate": "Sun, 20 Dec 2026 10:26:44 -0500",
-      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]"
+      "source": "The Hacker News",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "pubDate": "Tue, 22 Dec 2026 23:01:20 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroB"
     },
     {
-      "source": "BleepingComputer",
-      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "pubDate": "Sat, 19 Dec 2026 10:26:32 -0500",
-      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [.."
+      "source": "The Hacker News",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "pubDate": "Tue, 22 Dec 2026 20:23:38 +0530",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the "
     },
     {
-      "source": "BleepingComputer",
-      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "pubDate": "Sat, 19 Dec 2026 10:17:34 -0500",
-      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]"
+      "source": "The Hacker News",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "pubDate": "Tue, 22 Dec 2026 17:31:04 +0530",
+      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major imp"
     },
     {
-      "source": "BleepingComputer",
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "pubDate": "Fri, 18 Dec 2026 17:41:27 -0500",
-      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]"
+      "source": "The Hacker News",
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "pubDate": "Tue, 22 Dec 2026 17:30:00 +0530",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically"
     },
     {
-      "source": "BleepingComputer",
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "pubDate": "Fri, 18 Dec 2026 16:11:31 -0500",
-      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]"
+      "source": "The Hacker News",
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "pubDate": "Tue, 22 Dec 2026 14:21:20 +0530",
+      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for "
     },
     {
-      "source": "BleepingComputer",
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "pubDate": "Fri, 18 Dec 2026 15:12:09 -0500",
-      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]"
+      "source": "The Hacker News",
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "pubDate": "Tue, 22 Dec 2026 13:03:08 +0530",
+      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 2"
     },
     {
-      "source": "BleepingComputer",
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "pubDate": "Fri, 18 Dec 2026 14:54:51 -0500",
-      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]"
+      "source": "The Hacker News",
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "pubDate": "Tue, 22 Dec 2026 08:09:40 +0530",
+      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when p"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "pubDate": "Tue, 22 Dec 2026 07:58:11 +0530",
+      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the "
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "pubDate": "Tue, 22 Dec 2026 07:56:28 +0530",
+      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and"
     },
     {
       "source": "The Hacker News",
@@ -2161,7 +2257,7 @@
     },
     {
       "source": "The Hacker News",
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
       "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
       "pubDate": "Mon, 21 Dec 2026 17:59:54 +0530",
       "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up b"
@@ -2228,76 +2324,6 @@
       "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
       "pubDate": "Fri, 18 Dec 2026 23:14:35 +0530",
       "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabi"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "pubDate": "Fri, 18 Dec 2026 17:32:23 +0530",
-      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "pubDate": "Fri, 18 Dec 2026 17:07:38 +0530",
-      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside "
-    },
-    {
-      "source": "The Hacker News",
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "pubDate": "Fri, 18 Dec 2026 16:55:19 +0530",
-      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into pr"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "pubDate": "Fri, 18 Dec 2026 16:43:35 +0530",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip I"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "pubDate": "Fri, 18 Dec 2026 14:26:08 +0530",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Th"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "pubDate": "Fri, 18 Dec 2026 11:34:58 +0530",
-      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "pubDate": "Fri, 18 Dec 2026 11:30:54 +0530",
-      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privile"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "pubDate": "Fri, 18 Dec 2026 10:51:43 +0530",
-      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw "
-    },
-    {
-      "source": "The Hacker News",
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "pubDate": "Fri, 18 Dec 2026 10:51:26 +0530",
-      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of aut"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "pubDate": "Fri, 18 Dec 2026 10:48:19 +0530",
-      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabil"
     }
   ]
 }
